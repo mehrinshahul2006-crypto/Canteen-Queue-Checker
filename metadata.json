@@ -1,0 +1,6 @@
+{
+  "name": "CanteenIQ",
+  "description": "Admin Terminal for real-time queue density monitoring, meal menu availability configurations, live community feeds, and predictive peak-hour analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
